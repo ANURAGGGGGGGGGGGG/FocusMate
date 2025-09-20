@@ -1,0 +1,84 @@
+[
+  {
+    "id": "1758295608627-j5pekm",
+    "candidateName": "",
+    "durationSeconds": 22,
+    "integrityScore": 100,
+    "events": [
+      {
+        "id": 1758295604498,
+        "type": "report_generated",
+        "description": "Proctoring report generated",
+        "timestamp": "8:56:44 PM",
+        "confidence": null,
+        "sessionTime": "00:22"
+      },
+      {
+        "id": 1758295602512,
+        "type": "session_ended",
+        "description": "Interview session ended",
+        "timestamp": "8:56:42 PM",
+        "confidence": null,
+        "sessionTime": "00:22"
+      },
+      {
+        "id": 1758295579704,
+        "type": "session_started",
+        "description": "Interview session began",
+        "timestamp": "8:56:19 PM",
+        "confidence": null,
+        "sessionTime": "00:00"
+      }
+    ],
+    "counts": {
+      "report_generated": 1,
+      "session_ended": 1,
+      "session_started": 1
+    },
+    "createdAt": "2025-09-19T15:26:48.627Z",
+    "meta": {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "1758300826462-05x3qh",
+    "candidateName": "",
+    "durationSeconds": 13,
+    "integrityScore": 100,
+    "events": [
+      {
+        "id": 1758300823213,
+        "type": "session_ended",
+        "description": "Interview session ended",
+        "timestamp": "10:23:43 PM",
+        "confidence": null,
+        "sessionTime": "00:13"
+      },
+      {
+        "id": 1758300822439,
+        "type": "session_paused",
+        "description": "Recording paused",
+        "timestamp": "10:23:42 PM",
+        "confidence": null,
+        "sessionTime": "00:13"
+      },
+      {
+        "id": 1758300809207,
+        "type": "session_started",
+        "description": "Interview session began",
+        "timestamp": "10:23:29 PM",
+        "confidence": null,
+        "sessionTime": "00:00"
+      }
+    ],
+    "counts": {
+      "session_ended": 1,
+      "session_paused": 1,
+      "session_started": 1
+    },
+    "createdAt": "2025-09-19T16:53:46.462Z",
+    "meta": {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+    }
+  }
+]
